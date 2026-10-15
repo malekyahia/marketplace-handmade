@@ -37,8 +37,9 @@ public class LignePanier {
     public Panier getPanier() { return panier; }
     public void setPanier(Panier panier) { this.panier = panier; }
 
-    public Produit getProduit() { return produit; }
-    public void setProduit(Produit produit) { this.produit = produit; }
+    public Produit getProduit() { return produit ;}
+    public void setProduit(Produit produit) { this.produit = produit; 
+    }
 
     public Integer getQuantite() { return quantite; }
     public void setQuantite(Integer quantite) { this.quantite = quantite; }
